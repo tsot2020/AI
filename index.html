@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0f353b"><title>오늘뭐먹지냉장고</title><style>
+*{box-sizing:border-box}body{margin:0;background:#e9f1f2;color:#142e36;font-family:"Plus Jakarta Sans",Pretendard,"Malgun Gothic",system-ui,sans-serif}button,input{font:inherit}button{cursor:pointer;min-height:44px}button:focus-visible,input:focus-visible{outline:3px solid #039b9a;outline-offset:3px}.shell{width:min(100% - 24px,1000px);margin:30px auto 44px}.hero{background:radial-gradient(ellipse at top right,#245c63,transparent 65%),#102f36;color:#fff;border-radius:30px 30px 17px 17px;padding:26px 30px 23px;box-shadow:0 12px 30px #143b4622}.handle{height:5px;width:48px;background:#668c91;margin:0 auto 25px;border-radius:8px}.top{display:flex;justify-content:space-between;align-items:center;gap:15px}.grade{display:inline-block;color:#bdf9df;background:#1d4f47;border:1px solid #38766a;border-radius:999px;padding:5px 10px;font-size:11px;font-weight:bold}h1{font-size:clamp(21px,5vw,36px);margin:9px 0 5px;letter-spacing:-.06em}.hero p{color:#c0d7db;margin:0;font-size:13px}.led{white-space:nowrap;color:#9beeff;background:#0a252e;border:1px solid #3c6670;border-radius:13px;padding:10px 13px;text-align:center;font:bold clamp(19px,4vw,30px) ui-monospace,monospace}.led small{display:block;font-size:8px;letter-spacing:.1em;margin-top:3px}.magnets{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin-top:24px}.magnet{border:1px solid #547780;background:#1b4149;color:#edf9fa;border-radius:12px;padding:7px 2px;font-weight:700;font-size:12px}.magnet[aria-pressed=true]{border-color:#91e7da;background:#275c61;box-shadow:0 3px 8px #080f1677}.shirt{display:inline-grid;place-items:center;width:23px;height:23px;border-radius:50%;background:var(--kit);color:#152c35;font-size:10px;margin-right:4px}.quote{margin-top:10px!important;min-height:20px}.seam{display:flex;align-items:center;gap:12px;color:#4d686e;letter-spacing:.16em;font:700 10px ui-monospace,monospace;margin:15px 0}.seam:before,.seam:after{content:"";height:1px;background:#bacdd0;flex:1}.grid{display:grid;grid-template-columns: .84fr 1.16fr;gap:14px;align-items:start}.panel{border:1px solid #d6e5e7;border-radius:22px;padding:22px;background:#ffffffd9;box-shadow:0 7px 22px #224e5c0b}h2{margin:0;font-size:20px;letter-spacing:-.045em}.sub{color:#506973;font-size:13px;margin:5px 0 18px}label{display:block;font-size:13px;font-weight:750;margin:14px 0 7px}input{width:100%;min-height:46px;border:1px solid #aebfc6;border-radius:10px;background:white;color:#142e36;padding:9px 12px}.choices,.quick{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}.chip{padding:0 11px;border:1px solid #cedee1;border-radius:999px;background:#f3f8f9;color:#23434b;font-size:12px;font-weight:bold}.chip[aria-pressed=true]{background:#203e46;color:white;border-color:#203e46}.primary{width:100%;background:#0f766e;color:#fff;border:0;border-radius:11px;font-weight:800;margin-top:15px}.primary:hover{background:#105f59}.heading{display:flex;align-items:center;justify-content:space-between;gap:8px}.cool{font-size:11px;color:#075b77;background:#e2f5fa;padding:5px 8px;border-radius:15px;white-space:nowrap}.empty{background:linear-gradient(#edf9fc,#f9fdff);border:1px dashed #aecdd8;border-radius:16px;text-align:center;padding:20px 10px}.fridge{width:61px;height:85px;margin:0 auto 10px;border:2px solid #7eb3c3;border-radius:13px;background:linear-gradient(125deg,#fff,#cae6ed);box-shadow:inset -8px 0 #acd5e23d,4px 5px #cae5ee;display:grid;place-items:center;color:#28738e;font-size:27px;position:relative}.fridge:after{content:"";position:absolute;top:29px;left:0;right:0;height:2px;background:#7eb3c3}.empty h3{margin:0;font-size:16px}.empty p{font-size:13px;color:#506973;margin:6px 0 12px}.quick{justify-content:center}.group{margin-top:13px}.group h3{font-size:13px;margin:0 0 7px}.item{display:flex;align-items:center;gap:8px;padding:9px;border:1px solid var(--edge);border-radius:13px;background:var(--bg);margin-bottom:7px}.item div{min-width:0;flex:1;overflow-wrap:anywhere}.item small{display:block;color:#465a64;font-size:11px;margin-top:4px}.badge{padding:4px 6px;border-radius:9px;font-weight:800;background:var(--ink);color:white;font-size:10px;white-space:nowrap}.item button{background:#fff;border:1px solid var(--edge);border-radius:10px;color:#18343a;font-size:12px;font-weight:750;padding:0 8px;white-space:nowrap}.expired{--bg:#fef2f2;--edge:#dc2626;--ink:#a82323}.danger{--bg:#fff1f2;--edge:#f4b4be;--ink:#ae2044}.warning{--bg:#fffbeb;--edge:#edce87;--ink:#805006}.safe{--bg:#f0fdf4;--edge:#aedec4;--ink:#08704c}.error{margin:6px 0;color:#991b1b;font-size:13px}.alert{background:#fff1f2;padding:10px 14px;border-radius:12px;margin-bottom:12px}[aria-invalid=true]{border-color:#dc2626}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);width:max-content;max-width:90vw;background:#145348;color:#fff;border-radius:12px;padding:12px 17px;z-index:2;font-size:13px;pointer-events:none}@keyframes leave{to{opacity:0;transform:translateX(8px)}}.leaving{animation:leave .16s ease both}@media(max-width:680px){.shell{margin-top:12px}.hero{padding:17px 14px}.grid{grid-template-columns:1fr}.panel{padding:16px}.handle{margin-bottom:16px}.magnets{margin-top:16px}.magnets .shirt{margin-right:3px}.top{gap:7px}.led{padding:8px}.hero p{font-size:12px}}@media(prefers-reduced-motion:reduce){.leaving{animation:none}}
+</style></head><body><main class="shell"><p id="storageError" class="error alert" role="alert" hidden>브라우저 저장이 차단되어 있어요. 일반 창에서 이용해 주세요.</p><header class="hero"><div class="handle" aria-hidden="true"></div><div class="top"><div><span class="grade">⚡ 에너지효율 1등급</span><h1>오늘뭐먹지냉장고</h1><p>냉장고를 열고, 오늘 먹을 재료를 골라요.</p></div><div class="led" aria-label="장식용 냉각 표시">❄ 2.5°C<small>DUAL COOLING</small></div></div><div class="magnets" aria-label="축구스타 마그넷"></div><p class="quote" aria-live="polite"></p></header><div class="seam">FROST FREE REFRIGERATOR</div><div class="grid"><section class="panel"><h2>식재료 쏙 넣기</h2><p class="sub">이름과 소비기한을 등록해요.</p><form novalidate><label for="name">식재료 이름</label><input id="name" placeholder="예: 찌개용 두부, 대파, 우유" aria-describedby="nameError" required><p class="error" id="nameError" role="alert" hidden></p><label for="date">소비기한</label><input id="date" type="date" aria-describedby="dateError" required><p class="error" id="dateError" role="alert" hidden></p><div class="choices" aria-label="빠른 날짜 선택"></div><button class="primary">냉장고에 넣기 ＋</button></form></section><section class="panel"><div class="heading"><h2>냉장실 선반</h2><span class="cool">❄ 서리 방지</span></div><p class="sub" id="summary" aria-live="polite"></p><div id="shelf"></div></section></div></main><div role="status" aria-live="polite" id="toast"></div><script>
+"use strict";
+const $=s=>document.querySelector(s);
+const nameInput=$("#name"), date=$("#date"), shelf=$("#shelf"), summary=$("#summary");
+const key="oneul-fridge.ingredients.v1";
+const pad=n=>String(n).padStart(2,"0");
+function dateAfter(days=0){
+  const d=new Date();
+  d.setDate(d.getDate()+days);
+  return [d.getFullYear(),pad(d.getMonth()+1),pad(d.getDate())].join("-");
+}
+const stamp=value=>Date.parse(value+"T00:00:00Z");
+const validDate=value=>/^\d{4}-\d{2}-\d{2}$/.test(value)&&Number.isFinite(stamp(value))&&new Date(stamp(value)).toISOString().slice(0,10)===value;
+let items=[], toastTimer;
+try {
+  const raw=localStorage.getItem(key);
+  if(raw!==null){
+    const parsed=JSON.parse(raw);
+    if(Array.isArray(parsed)) items=parsed.filter(row=>row&&typeof row.id==="string"&&typeof row.name==="string"&&validDate(row.date));
+  }
+  localStorage.setItem(key,JSON.stringify(items));
+}catch{ $("#storageError").hidden=false; }
+
+function persist(next){
+  try{
+    localStorage.setItem(key,JSON.stringify(next));
+    $("#storageError").hidden=true;
+    items=next;
+    return true;
+  }catch{
+    $("#storageError").hidden=false;
+    return false;
+  }
+}
+function element(tag,classes,content){
+  const el=document.createElement(tag);
+  if(classes)el.className=classes;
+  if(content)el.textContent=content;
+  return el;
+}
+function button(label,classes,action){
+  const control=element("button",classes,label);
+  control.type="button";
+  control.addEventListener("click",action);
+  return control;
+}
+function notify(message){
+  const toast=$("#toast");
+  toast.className="toast";
+  toast.textContent=message;
+  clearTimeout(toastTimer);
+  toastTimer=setTimeout(()=>{toast.textContent="";toast.className="";},2000);
+}
+const presets=[3,7,14].map(days=>{
+  const control=button("+"+days+"일","chip",()=>{date.value=dateAfter(days);syncDate();});
+  $(".choices").append(control);
+  return {days,control};
+});
+function fieldError(input,message=""){
+  const target=$("#"+input.id+"Error");
+  target.textContent=message;
+  target.hidden=!message;
+  input.setAttribute("aria-invalid",String(Boolean(message)));
+}
+function syncDate(){
+  fieldError(date);
+  for(const {days,control} of presets) control.setAttribute("aria-pressed",String(date.value===dateAfter(days)));
+}
+date.addEventListener("input",syncDate);
+nameInput.addEventListener("input",()=>fieldError(nameInput));
+date.value=dateAfter(3);
+syncDate();
+
+function add(name,expiry){
+  const id=globalThis.crypto?.randomUUID?.()??Date.now().toString(36)+Math.random().toString(36).slice(2);
+  if(!persist([...items,{id,name,date:expiry}]))return false;
+  render();
+  notify("냉장고에 추가되었습니다!");
+  return true;
+}
+$("form").addEventListener("submit",event=>{
+  event.preventDefault();
+  const name=nameInput.value.trim();
+  if(!name||Array.from(name).length>15){
+    fieldError(nameInput,"식재료 이름을 1~15자로 입력해 주세요.");
+    nameInput.focus();
+    return;
+  }
+  if(!validDate(date.value)){fieldError(date,"소비기한을 선택해 주세요.");date.focus();return;}
+  if(add(name,date.value)){
+    nameInput.value="";
+    date.value=dateAfter(3);
+    syncDate();
+  }
+});
+
+const players=[
+  ["호날두","7","#ffa5a9","SIUUU! 냉장고 소비기한 철통 방어!"],
+  ["메시","10","#a8e1ff","오늘의 어시스트. 임박한 재료부터 골라봐요!"],
+  ["홀란드","9","#a9ebc7","오늘의 해트트릭! 남은 재료로 저녁 한 끼 어때요?"],
+  ["음바페","7","#d5bdff","스피드런 시작! 오늘까지인 재료부터 챙겨요."]
+];
+const magnets=players.map(([name,number,color,quote])=>{
+  const control=button(name,"magnet",()=>{
+    for(const magnet of magnets) magnet.setAttribute("aria-pressed",String(magnet===control));
+    $(".quote").textContent=quote;
+  });
+  const shirt=element("span","shirt",number);
+  shirt.setAttribute("aria-hidden","true");
+  shirt.style.setProperty("--kit",color);
+  control.prepend(shirt);
+  $(".magnets").append(control);
+  return control;
+});
+magnets[0].click();
+
+const groups=[
+  {id:"expired",title:"기한 경과 주의",matches:d=>d<0},
+  {id:"danger",title:"긴급 소비 · 오늘 ~ D-2",matches:d=>d>=0&&d<=2},
+  {id:"warning",title:"주의 소비 · D-3 ~ D-5",matches:d=>d>=3&&d<=5},
+  {id:"safe",title:"신선 안심 · D-6 이상",matches:d=>d>=6}
+];
+function render(){
+  const today=stamp(dateAfter());
+  const sorted=items.map(item=>({...item,days:(stamp(item.date)-today)/86400000})).sort((a,b)=>a.days-b.days);
+  const urgent=sorted.filter(row=>row.days>=0&&row.days<=2).length;
+  const expired=sorted.filter(row=>row.days<0).length;
+  summary.textContent=[
+    "보관 중 "+items.length+"개",
+    expired?"기한 만료 "+expired+"개":"",
+    urgent?"빨간불 식재료 "+urgent+"개 · 오늘 먼저 드세요":""
+  ].filter(Boolean).join(" · ");
+  shelf.replaceChildren();
+  if(!sorted.length){
+    const empty=element("div","empty");
+    const fridge=element("div","fridge","❄");
+    fridge.setAttribute("aria-hidden","true");
+    const quick=element("div","quick");
+    for(const [name,days] of [["달걀",14],["두부",3],["우유",7],["삼겹살",3]]){
+      quick.append(button(name+" +"+days+"일","chip",()=>add(name,dateAfter(days))));
+    }
+    empty.append(fridge,element("h3","","냉장고가 텅 비어 있어요!"),element("p","","위에서 첫 식재료를 등록해 보세요."),quick);
+    shelf.append(empty);
+    return;
+  }
+  for(const group of groups){
+    const rows=sorted.filter(row=>group.matches(row.days));
+    if(!rows.length)continue;
+    const section=element("section","group");
+    section.append(element("h3","",group.title));
+    for(const row of rows){
+      const card=element("article","item "+group.id);
+      const info=element("div");
+      info.append(element("strong","",row.name),element("small","","소비기한 "+row.date));
+      const badge=row.days<0?"기한 만료 D+"+(-row.days):row.days===0?"오늘까지":"D-"+row.days;
+      const action=button(row.days<0?"비우기":"소비 완료","",()=>{
+        if(!persist(items.filter(item=>item.id!==row.id)))return;
+        action.disabled=true;
+        card.classList.add("leaving");
+        notify(row.days<0?"냉장고에서 비웠어요.":"소비 완료했어요!");
+        setTimeout(()=>{
+          const restoreFocus=document.activeElement===action||document.activeElement===document.body;
+          render();
+          if(restoreFocus)(shelf.querySelector("button")??nameInput).focus();
+        },160);
+      });
+      action.setAttribute("aria-label",row.name+" "+action.textContent);
+      card.append(info,element("span","badge",badge),action);
+      section.append(card);
+    }
+    shelf.append(section);
+  }
+}
+render();
+let previousDay=dateAfter();
+function refreshDay(){
+  const today=dateAfter();
+  if(today===previousDay)return;
+  previousDay=today;
+  syncDate();
+  render();
+}
+document.addEventListener("visibilitychange",refreshDay);
+setInterval(refreshDay,30000);
+</script></body></html>
