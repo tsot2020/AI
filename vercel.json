@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/%EC%8B%B9%EC%8B%B9%EB%83%89%EC%9E%A5%EA%B3%A0%EB%B9%84%EC%9A%B0%EA%B0%80.html"
+    }
+  ]
+}
